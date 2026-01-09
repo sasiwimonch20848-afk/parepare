@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อัลกอริทึมและผังงานที่สร้างสรรค์ | Creative Algorithms</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <nav id="navbar"
+        style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 1rem 2rem; transition: all 0.3s ease;">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; padding: 0;">
+            <a href="#" class="logo" style="text-decoration: none; font-size: 1.5rem; font-weight: 800; color: #fff;">
+                <i class="fas fa-cubes" style="color: var(--accent-primary);"></i> Algo<span
+                    style="color: var(--accent-secondary);">Creative</span>
+            </a>
+            <ul class="nav-links" style="display: flex; gap: 2rem; list-style: none;">
+                <li><a href="#pre-algo">คิดเป็นขั้นตอน</a></li>
+                <li><a href="#definition">อัลกอริทึมคือ?</a></li>
+                <li><a href="#real-world">ในชีวิตจริง</a></li>
+                <li><a href="#flowchart">ผังงาน</a></li>
+                <li><a href="#activities">กิจกรรม</a></li>
+                <li><a href="quiz.html" style="color: var(--accent-secondary); font-weight: bold;"><i
+                            class="fas fa-edit"></i> แบบทดสอบ</a></li>
+            </ul>
+            <!-- Mobile Menu Toggle (Optional visual) -->
+            <div class="menu-toggle" style="display: none; font-size: 1.5rem; color: white; cursor: pointer;">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero container hidden"
+        style="display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 300px;">
+            <h1>อัลกอริทึม <span style="color: var(--accent-secondary);">&</span> ผังงาน<br>ที่สร้างสรรค์</h1>
+            <p>เปิดโลกแห่งการคิดเป็นระบบ และการออกแบบตรรกะที่สวยงาม<br>Algorithm & Flowchart Design</p>
+            <a href="#definition" class="hero-btn">เริ่มเรียนรู้เลย <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+            <img src="hero_bg.png" alt="Creative Algorithm Abstract Art"
+                style="width: 100%; max-width: 500px; border-radius: 20px; box-shadow: 0 0 30px rgba(99, 102, 241, 0.3); animation: float 6s ease-in-out infinite;">
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="custom-shape-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Learning Roadmap Section -->
+    <section id="roadmap" class="container hidden" style="text-align: center; padding-top: 2rem;">
+        <h2><i class="fas fa-map-signs" style="color: #fbbf24;"></i> เส้นทางการเรียนรู้ (Learning Path)</h2>
+        <p style="margin-bottom: 3rem;">เดินทางสู่การเป็นนักคิดอัลกอริทึม ด้วย 5 ก้าวสำคัญ</p>
+
+        <div class="roadmap-container">
+            <!-- Step 1 -->
+            <div class="roadmap-item">
+                <div class="roadmap-node" style="border-color: #fbbf24; background: rgba(251, 191, 36, 0.2);">
+                    <i class="fas fa-lightbulb" style="color: #fbbf24;"></i>
+                </div>
+                <div class="roadmap-content">
+                    <h4>1. ริเริ่ม (Idea)</h4>
+                    <p>ฝึกคิดเป็นขั้นตอน</p>
+                    <a href="#pre-algo">ไปดูเลย</a>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="roadmap-item">
+                <div class="roadmap-node" style="border-color: #ec4899; background: rgba(236, 72, 153, 0.2);">
+                    <i class="fas fa-brain" style="color: #ec4899;"></i>
+                </div>
+                <div class="roadmap-content">
+                    <h4>2. เข้าใจ (Logic)</h4>
+                    <p>รู้จักอัลกอริทึม</p>
+                    <a href="#definition">ไปดูเลย</a>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="roadmap-item">
+                <div class="roadmap-node" style="border-color: #22c55e; background: rgba(34, 197, 94, 0.2);">
+                    <i class="fas fa-project-diagram" style="color: #22c55e;"></i>
+                </div>
+                <div class="roadmap-content">
+                    <h4>3. เขียนแผน (Flow)</h4>
+                    <p>วาดผังงาน Flowchart</p>
+                    <a href="#flowchart">ไปดูเลย</a>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="roadmap-item">
+                <div class="roadmap-node" style="border-color: #3b82f6; background: rgba(59, 130, 246, 0.2);">
+                    <i class="fas fa-laptop-code" style="color: #3b82f6;"></i>
+                </div>
+                <div class="roadmap-content">
+                    <h4>4. ลงมือ (Action)</h4>
+                    <p>ประยุกต์ใช้จริง</p>
+                    <a href="#real-world">ไปดูเลย</a>
+                </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="roadmap-item">
+                <div class="roadmap-node" style="border-color: white; background: rgba(255, 255, 255, 0.2);">
+                    <i class="fas fa-flag-checkered" style="color: white;"></i>
+                </div>
+                <div class="roadmap-content">
+                    <h4>5. วัดผล (Quiz)</h4>
+                    <p>ทดสอบความรู้</p>
+                    <a href="quiz.html">ไปดูเลย</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-Algorithm Section -->
+    <section id="pre-algo" class="container hidden">
+        <h2>คิดเป็นขั้นตอน... ก่อนจะเรียกว่าอัลกอริทึม</h2>
+        <div class="card" style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p>
+                ก่อนที่เราจะสร้างอัลกอริทึมได้ เราต้องเริ่มต้นจาก <strong>"การคิดอย่างเป็นระบบ" (Computational
+                    Thinking)</strong>
+                คือการมองเห็นปัญหา แตกปัญหาออกเป็นส่วนย่อยๆ (Decomposition)
+                และจัดลำดับความคิดในการแก้ปัญหาอย่างเป็นขั้นตอน
+            </p>
+            <p>
+                การฝึกคิดเป็นขั้นตอน ช่วยให้เราไม่สับสนเมื่อต้องเจอกับปัญหาที่ซับซ้อน
+                และเป็นพื้นฐานสำคัญที่สุดในการเขียนโปรแกรมทุกภาษาในโลก
+            </p>
+            <i class="fas fa-layer-group" style="font-size: 3rem; color: var(--accent-primary); margin-top: 1rem;"></i>
+        </div>
+
+        <div style="margin-top: 3rem;">
+            <h3 style="text-align: center; margin-bottom: 2rem; color: var(--accent-secondary);">
+                การคิดเป็นลำดับขั้นในชีวิตประจำวัน</h3>
+            <div class="card-grid">
+                <div class="card">
+                    <h4><i class="fas fa-utensils"></i> ต้มบะหมี่</h4>
+                    <p>ต้มน้ำ &rarr; ใส่เส้น &rarr; ใส่เครื่องปรุง &rarr; รอสุก &rarr; กิน <br> (ถ้าข้ามขั้นตอน เช่น
+                        กินก่อนต้ม ก็จะไม่ได้ผลลัพธ์ที่ต้องการ)</p>
+                </div>
+                <div class="card">
+                    <h4><i class="fas fa-gamepad"></i> เล่นเกม</h4>
+                    <p>เปิดเกม &rarr; เลือกด่าน &rarr; วางแผน &rarr; เล่นจนชนะ <br>
+                        (ทุกการกระทำมีการตัดสินใจและเงื่อนไขแพ้/ชนะ)</p>
+                </div>
+                <div class="card">
+                    <h4><i class="fas fa-tshirt"></i> แต่งตัวไปเรียน</h4>
+                    <p>อาบน้ำ &rarr; ใส่ชุดชั้นใน &rarr; ใส่เสื้อ &rarr; ใส่กางเกง/กระโปรง &rarr; ใส่ถุงเท้า &rarr;
+                        ใส่รองเท้า</p>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 2rem; font-size: 1.2rem; color: #fff;">
+                จากกิจวัตรประจำวันเหล่านี้ &rarr; <strong>สู่แนวคิดอัลกอริทึม</strong> <br>
+                <span
+                    style="font-size: 1rem; color: #94a3b8;">(คอมพิวเตอร์ก็ต้องการคำสั่งที่ชัดเจนแบบนี้เช่นกัน!)</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Definition Section -->
+    <section id="definition" class="container hidden">
+        <h2>อัลกอริทึมคืออะไร? (What is Algorithm?)</h2>
+
+        <!-- Intro & Meaning -->
+        <div class="card-grid" style="grid-template-columns: 1fr; gap: 2rem;">
+            <div class="card" style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+                <div style="flex: 3; min-width: 300px;">
+                    <h3><a href="https://www.scimath.org/lesson-technology/item/8809-2018-09-21-02-51-34"
+                            target="_blank" style="text-decoration: none; color: inherit;"><i class="fas fa-brain"></i>
+                            ความหมายของอัลกอริทึม</a>
+                    </h3>
+                    <p>
+                        อัลกอริทึม (Algorithm) คือ <strong>"ขั้นตอนวิธี"</strong>
+                        ในการแก้ปัญหาที่ถูกออกแบบมาอย่างเป็นระบบ
+                        ลำดับขั้นตอนชัดเจน
+                        ตั้งแต่จุดเริ่มต้นไปจนถึงจุดสิ้นสุด (Start &rarr; End) โดยไม่มีความคลุมเครือ เพื่อให้ใครก็ตาม
+                        (หรือคอมพิวเตอร์) ที่ทำตามขั้นตอนนี้
+                        จะได้ผลลัพธ์ที่ถูกต้องเหมือนกันทุกครั้ง
+                    </p>
+                    <div
+                        style="background: rgba(99, 102, 241, 0.1); padding: 1.5rem; border-radius: 1rem; border-left: 4px solid var(--accent-primary);">
+                        <h4><i class="fas fa-microchip"></i> ทำไมคอมพิวเตอร์ต้องใช้อัลกอริทึม?</h4>
+                        <p style="margin-bottom: 0;">
+                            คอมพิวเตอร์ "ฉลาดแต่ไม่เฉลียว" มันทำงานได้รวดเร็วมาก แต่ <span
+                                style="color: var(--accent-secondary); font-weight: bold;">"คิดเองไม่เป็น"</span>
+                            เราจึงต้องป้อนคำสั่งแบบ Step-by-Step (อัลกอริทึม) เพื่อชี้แนะมันว่าต้องทำอะไรบ้าง
+                            หากคำสั่งไม่ชัดเจน คอมพิวเตอร์ก็จะ Error หรือทำงานผิดพลาดทันที
+                        </p>
+                    </div>
+                </div>
+                <div style="flex: 2; min-width: 250px; text-align: center;">
+                    <img src="algo_brain.png" alt="Computational Brain"
+                        style="width: 100%; max-width: 350px; border-radius: 15px; border: 2px solid rgba(255,255,255,0.1);">
+                </div>
+            </div>
+        </div>
+
+        <!-- Comparison Infographic -->
+        <div style="margin-top: 3rem;">
+            <h3 style="text-align: center; margin-bottom: 2rem;">💡 เทียบให้เห็นภาพ: <span
+                    style="color: #ef4444;">คิดมั่ว</span> vs <span style="color: #22c55e;">คิดเป็นขั้นตอน</span></h3>
+
+            <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+                <!-- Chaotic Thinking -->
+                <div class="card" style="flex: 1; border-color: #ef4444; background: rgba(239, 68, 68, 0.05);">
+                    <h4 style="color: #ef4444; text-align: center; font-size: 1.5rem; margin-bottom: 1rem;">
+                        <i class="fas fa-dizzy"></i> คิดมั่ว (No Algorithm)
+                    </h4>
+                    <div
+                        style="position: relative; height: 150px; border: 2px dashed #ef4444; border-radius: 10px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                        <!-- Chaotic lines visuals (CSS) -->
+                        <div style="position: absolute; width: 100%; height: 100%; opacity: 0.3;">
+                            <svg width="100%" height="100%">
+                                <path d="M10,10 Q50,100 90,20 T150,80" fill="none" stroke="#ef4444" stroke-width="2" />
+                                <path d="M20,80 Q80,10 180,90 T250,20" fill="none" stroke="#ef4444" stroke-width="2" />
+                            </svg>
+                        </div>
+                        <p style="text-align: center; color: #fca5a5;">
+                            "ลองทำไปเรื่อย...<br>เดี๋ยวก็ได้เองมั้ง?"
+                        </p>
+                    </div>
+                    <ul style="margin-top: 1.5rem; list-style: none; color: #fca5a5;">
+                        <li>❌ ไม่มีแบบแผน เสียเวลา</li>
+                        <li>❌ ผลลัพธ์ไม่แน่นอน (บางทีถูก บางทีผิด)</li>
+                        <li>❌ แก้ปัญหาซ้ำเดิมยาก</li>
+                    </ul>
+                </div>
+
+                <!-- Step-by-Step Thinking -->
+                <div class="card" style="flex: 1; border-color: #22c55e; background: rgba(34, 197, 94, 0.05);">
+                    <h4 style="color: #22c55e; text-align: center; font-size: 1.5rem; margin-bottom: 1rem;">
+                        <i class="fas fa-tasks"></i> คิดเป็นขั้นตอน (Algorithm)
+                    </h4>
+                    <div
+                        style="position: relative; height: 150px; border: 2px solid #22c55e; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;">
+                        <div style="display: flex; gap: 5px; align-items: center;">
+                            <span
+                                style="background:#22c55e; color:white; padding:2px 8px; border-radius:4px; font-size: 0.8rem;">1</span>
+                            <div style="width: 20px; height: 2px; background: #22c55e;"></div>
+                            <span
+                                style="background:#22c55e; color:white; padding:2px 8px; border-radius:4px; font-size: 0.8rem;">2</span>
+                            <div style="width: 20px; height: 2px; background: #22c55e;"></div>
+                            <span
+                                style="background:#22c55e; color:white; padding:2px 8px; border-radius:4px; font-size: 0.8rem;">3</span>
+                        </div>
+                        <p style="text-align: center; color: #86efac; margin-bottom: 0;">
+                            "วางแผน > ลงมือ > สำเร็จ"
+                        </p>
+                    </div>
+                    <ul style="margin-top: 1.5rem; list-style: none; color: #86efac;">
+                        <li>✅ มีลำดับชัดเจน ประหยัดเวลา</li>
+                        <li>✅ ผลลัพธ์ถูกต้องเสมอ</li>
+                        <li>✅ ส่งต่อให้คนอื่น (หรือคอมฯ) ทำแทนได้</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Algorithm Formats Section -->
+    <section id="algo-types" class="container hidden">
+        <h2>รูปแบบและการเขียนอัลกอริทึม</h2>
+
+        <!-- Part 1: Representation Methods -->
+        <div style="margin-bottom: 4rem;">
+            <h3 style="color: var(--accent-secondary); margin-bottom: 1.5rem;">เครื่องมือในการเขียนอัลกอริทึม (3 รูปแบบ)
+            </h3>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>1. แบบบรรยาย (Natural Language)</h4>
+                    <p>การบรรยายเป็นข้อความภาษาพูดทั่วไป เป็นขั้นตอน 1, 2, 3 เข้าใจง่ายที่สุด
+                        แต่อาจมีความคลุมเครือทางภาษา</p>
+                    <div
+                        style="background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 8px; font-size: 0.9rem;">
+                        "รับค่าความกว้าง และความยาว แล้วนำมาคูณกัน"
+                    </div>
+                </div>
+                <div class="card">
+                    <h4>2. รหัสเทียม (Pseudocode)</h4>
+                    <p>การจำลองคำสั่งให้ใกล้เคียงกับภาษาคอมพิวเตอร์ (อังกฤษ) ตัดรายละเอียดจุกจิกออก เน้นโครงสร้างตรรกะ
+                    </p>
+                    <div
+                        style="background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 8px; font-family: monospace; font-size: 0.9rem;">
+                        READ width<br>READ length<br>COMPUTE area = width * length
+                    </div>
+                </div>
+                <div class="card">
+                    <h4>3. ผังงาน (Flowchart)</h4>
+                    <p>การใช้ "สัญลักษณ์รูปภาพ" สื่อสารความหมาย เป็นสากลที่สุด
+                        เห็นภาพรวมการทำงานและการไหลของข้อมูลชัดเจน</p>
+                    <div style="text-align: center; margin-top: 1rem;">
+                        <i class="fas fa-project-diagram" style="font-size: 2rem; color: var(--accent-primary);"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Part 2: Control Structures -->
+        <h3 style="color: var(--accent-secondary); margin-bottom: 1.5rem;">โครงสร้างการทำงาน (Control Structures)</h3>
+        <div class="card-grid">
+            <div class="card">
+                <h3><i class="fas fa-arrow-down" style="color: var(--accent-primary);"></i> แบบลำดับ (Sequential)</h3>
+                <p>ทำงานตามลำดับจากบนลงล่าง ไม่มีการกระโดดข้ามขั้นตอน เป็นรูปแบบที่ง่ายและตรงไปตรงมาที่สุด</p>
+                <div
+                    style="font-family: monospace; color: #94a3b8; background: rgba(0,0,0,0.2); padding: 0.5rem; border-radius: 5px;">
+                    Start &rarr; Step 1 &rarr; Step 2 &rarr; End
+                </div>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-code-branch" style="color: var(--accent-secondary);"></i> แบบทางเลือก (Decision)
+                </h3>
+                <p>มีการตัดสินใจเพื่อเลือกทิศทางการทำงาน โดยใช้เงื่อนไข (เช่น ถ้า...แล้ว...มิฉะนั้น)
+                    ทำให้เกิดผลลัพธ์ที่แตกต่างกัน</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-sync" style="color: var(--accent-primary);"></i> แบบทำซ้ำ (Repetition)</h3>
+                <p>ทำขั้นตอนเดิมซ้ำๆ จนกว่าจะครบตามเงื่อนไขที่กำหนด (Loop) เช่น การวนรอบทำอาหารจนกว่าจะสุก</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Algorithms in Real Life Section -->
+    <section id="real-world" class="container hidden">
+        <h2>อัลกอริทึมในชีวิตจริง (Algorithms in Real Life)</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
+            อัลกอริทึมไม่ได้อยู่แค่ในคอมพิวเตอร์ แต่มันซ่อนอยู่ในทุกจังหวะชีวิตและการตัดสินใจของเรา
+        </p>
+
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <img src="daily_tech.png" alt="Daily Life Technology"
+                style="width: 100%; max-width: 600px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+        </div>
+
+        <div class="card-grid">
+            <!-- 1. Life Algorithms -->
+            <div class="card" style="display: flex; flex-direction: column;">
+                <div style="font-size: 2.5rem; color: #fbbf24; margin-bottom: 1rem;">
+                    <i class="fas fa-sun"></i>
+                </div>
+                <h3>1. อัลกอริทึมการใช้ชีวิต</h3>
+                <p>เราทุกคนมี "สูตรสำเร็จ" ในกิจวัตรประจำวันโดยไม่รู้ตัว</p>
+                <ul style="color: #cbd5e1; list-style: none; padding-left: 0; flex-grow: 1;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: #fbbf24;"></i>
+                        <strong>การแต่งตัว:</strong> ดูพยากรณ์อากาศ > เลือกเสื้อผ้า > ใส่ชุด
+                    </li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: #fbbf24;"></i>
+                        <strong>การจัดกระเป๋า:</strong> ของใหญ่ไว้ล่าง > ของเล็กไว้บน > ของใช้บ่อยไว้ช่องหน้า
+                    </li>
+                </ul>
+                <a href="https://krubom.com/blog/technology/algorithms-in-daily-life" target="_blank" class="hero-btn"
+                    style="margin-top: 1rem; text-align: center; font-size: 0.9rem; padding: 0.5rem;">
+                    อ่านเพิ่มเติม <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+
+            <!-- 2. Apps -->
+            <div class="card" style="display: flex; flex-direction: column;">
+                <div style="font-size: 2.5rem; color: #ec4899; margin-bottom: 1rem;">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>2. อัลกอริทึมในแอปที่คุณใช้</h3>
+                <p>เบื้องหลังแอปดัง คืออัลกอริทึมที่ "รู้ใจ" คุณ</p>
+                <ul style="color: #cbd5e1; list-style: none; padding-left: 0; flex-grow: 1;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fab fa-tiktok" style="color: #ec4899;"></i>
+                        <strong>TikTok/Reels:</strong> วิเคราะห์ว่าคุณดูคลิปไหนจบนานที่สุด แล้วส่งคลิปแนวเดียวกันมาให้
+                    </li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-map-marked-alt" style="color: #ec4899;"></i>
+                        <strong>Maps:</strong> คำนวณเส้นทางที่สั้นและรถติดน้อยที่สุด (Shortest Path)
+                    </li>
+                </ul>
+                <a href="https://sproutsocial.com/insights/social-media-algorithms/" target="_blank" class="hero-btn"
+                    style="margin-top: 1rem; text-align: center; font-size: 0.9rem; padding: 0.5rem;">
+                    อ่านเพิ่มเติม <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+
+            <!-- 3. Decision Making -->
+            <div class="card" style="display: flex; flex-direction: column;">
+                <div style="font-size: 2.5rem; color: #22c55e; margin-bottom: 1rem;">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+                <h3>3. อัลกอริทึมกับการตัดสินใจ</h3>
+                <p>ใช้ตรรกะแบบคอมพิวเตอร์แก้ปัญหาชีวิต</p>
+                <div
+                    style="background: rgba(34, 197, 94, 0.1); padding: 1rem; border-radius: 8px; font-size: 0.9rem; flex-grow: 1;">
+                    <strong>Decision Tree:</strong><br>
+                    "วันนี้จะกินอะไร?"<br>
+                    &darr;<br>
+                    มีเงิน > 100? : (ใช่) กินอาหารญี่ปุ่น / (ไม่) กินร้านตามสั่ง
+                </div>
+                <a href="https://thedecisionlab.com/reference-guide/computer-science/algorithm" target="_blank"
+                    class="hero-btn" style="margin-top: 1rem; text-align: center; font-size: 0.9rem; padding: 0.5rem;">
+                    อ่านเพิ่มเติม <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flowchart Section -->
+    <section id="flowchart" class="container hidden">
+        <h2>ผังงาน (Flowchart)</h2>
+
+        <!-- Meaning & Benefits -->
+        <div class="card-grid" style="grid-template-columns: 1fr;">
+            <div class="card">
+                <h3><i class="fas fa-project-diagram"></i> ผังงานคืออะไร?</h3>
+                <p>
+                    <strong>ผังงาน (Flowchart)</strong> คือ เครื่องมือที่ใช้ <strong>"สัญลักษณ์รูปภาพ"
+                        (Symbols)</strong> ที่เป็นมาตรฐานสากล
+                    มาใช้แทนความหมายและการทำงานในแต่ละขั้นตอน ของอัลกอริทึม
+                    ช่วยให้เห็นภาพรวมของระบบงาน ตั้งแต่จุดเริ่มต้น จนถึงจุดสิ้นสุด และความสัมพันธ์ระหว่างขั้นตอนต่างๆ
+                    ได้ชัดเจนกว่าการบรรยายด้วยข้อความ
+                </p>
+                <div
+                    style="margin-top: 1.5rem; background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 10px;">
+                    <h4 style="color: var(--accent-secondary);"><i class="fas fa-lightbulb"></i>
+                        ผังงานช่วยให้เราเข้าใจการทำงานอย่างไร?</h4>
+                    <ul style="margin-left: 1.5rem; margin-top: 0.5rem; color: #cbd5e1;">
+                        <li><strong>เห็นภาพรวม (Visual):</strong> มนุษย์สมองประมวลผลรูปภาพได้ดีกว่าข้อความ</li>
+                        <li><strong>เป็นสากล (Universal):</strong> สัญลักษณ์เหมือนกันทั่วโลก
+                            โปรแกรมเมอร์ภาษาไหนดูก็เข้าใจ</li>
+                        <li><strong>ตรวจสอบง่าย (Debug):</strong> ไล่สายเส้นลูกศร (Flow lines) เพื่อหาจุดผิดพลาด
+                            หรือจุดตาย (Dead lock) ได้ง่าย</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- VS Comparison -->
+        <div style="margin-top: 3rem; margin-bottom: 3rem;">
+            <h3 style="text-align: center; margin-bottom: 2rem;">⚔️ เปรียบเทียบ: อัลกอริทึม vs ผังงาน</h3>
+            <div style="overflow-x: auto;">
+                <table
+                    style="width: 100%; border-collapse: collapse; background: var(--glass-bg); border-radius: 1rem; overflow: hidden;">
+                    <thead style="background: rgba(99, 102, 241, 0.2);">
+                        <tr>
+                            <th style="padding: 1rem; text-align: left; color: var(--accent-primary);">หัวข้อเปรียบเทียบ
+                            </th>
+                            <th style="padding: 1rem; text-align: left; color: #fff;"><i class="fas fa-list-ol"></i>
+                                อัลกอริทึม</th>
+                            <th style="padding: 1rem; text-align: left; color: #fff;"><i
+                                    class="fas fa-project-diagram"></i> ผังงาน</th>
+                        </tr>
+                    </thead>
+                    <tbody style="color: #cbd5e1;">
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 1rem; font-weight: bold;">1. รูปแบบ</td>
+                            <td style="padding: 1rem;">ข้อความ / รหัสเทียม (Text-based)</td>
+                            <td style="padding: 1rem;">รูปภาพ / สัญลักษณ์ (Graphical)</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 1rem; font-weight: bold;">2. จุดเด่น</td>
+                            <td style="padding: 1rem;">ละเอียด ลงลึกตรรกะคำนวณ</td>
+                            <td style="padding: 1rem;">มองง่าย เห็นลำดับและเงื่อนไขชัด</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1rem; font-weight: bold;">3. ความเหมาะสม</td>
+                            <td style="padding: 1rem;">ใช้ร่าง Logic ก่อนเขียนโค้ด</td>
+                            <td style="padding: 1rem;">ใช้นำเสนองาน / อธิบายระบบให้คนอื่นเข้าใจ</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Interactive Symbol Gallery -->
+        <h3 style="margin-top: 3rem; color: var(--accent-secondary); text-align: center;">
+            สัญลักษณ์ผังงาน...ภาษาสากลของการคิด</h3>
+        <p style="text-align: center; margin-bottom: 2rem; color: #94a3b8;">
+            (กดที่ปุ่มเพื่อดูรายละเอียดของแต่ละสัญลักษณ์)</p>
+
+        <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 2rem;">
+
+            <!-- Card 1: Start/End -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fc-shape start-end">Start / End</div>
+                        <h4 style="margin-top: 1.5rem; color: var(--accent-primary);">Start / End</h4>
+                        <p style="color: #94a3b8; font-size: 0.9rem;">(จุดเริ่มต้น/สิ้นสุด)</p>
+                        <div class="flip-hint"><i class="fas fa-hand-pointer"></i> แตะเพื่อดูความหมาย</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4 style="margin-bottom: 1rem; color: var(--accent-primary);">Start / End (Terminator)</h4>
+                        <p>จุดเริ่มต้นและจุดสิ้นสุดของผังงาน</p>
+                        <ul style="text-align: left; padding-left: 1.5rem; font-size: 0.9rem; color: #cbd5e1;">
+                            <li>มีได้เพียง 1 จุดเริ่มต้น</li>
+                            <li>ต้องมีทิศทางเข้า/ออกชัดเจน</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Process -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fc-shape process">Process</div>
+                        <h4 style="margin-top: 1.5rem; color: var(--accent-primary);">Process</h4>
+                        <p style="color: #94a3b8; font-size: 0.9rem;">(การประมวลผล)</p>
+                        <div class="flip-hint"><i class="fas fa-hand-pointer"></i> แตะเพื่อดูความหมาย</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4 style="margin-bottom: 1rem; color: var(--accent-primary);">Process (Action)</h4>
+                        <p>การกระทำหรือการคำนวณ</p>
+                        <div
+                            style="background: rgba(255,255,255,0.1); padding: 0.5rem; border-radius: 5px; font-size: 0.9rem;">
+                            ตัวอย่าง:<br>
+                            x = x + 1<br>
+                            ต้มน้ำให้เดือด
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Input/Output -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fc-shape io">Input / Output</div>
+                        <h4 style="margin-top: 1.5rem; color: var(--accent-primary);">Input / Output</h4>
+                        <p style="color: #94a3b8; font-size: 0.9rem;">(รับ/แสดงผล)</p>
+                        <div class="flip-hint"><i class="fas fa-hand-pointer"></i> แตะเพื่อดูความหมาย</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4 style="margin-bottom: 1rem; color: var(--accent-primary);">General I/O</h4>
+                        <p>การรับข้อมูลเข้าหรือแสดงผลโดยไม่ระบุอุปกรณ์</p>
+                        <div
+                            style="background: rgba(255,255,255,0.1); padding: 0.5rem; border-radius: 5px; font-size: 0.9rem;">
+                            ตัวอย่าง:<br>
+                            รับค่าอายุ<br>
+                            แสดงผลลัพธ์
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Decision -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fc-shape decision"><span>?</span></div>
+                        <h4 style="margin-top: 1.5rem; color: var(--accent-primary);">Decision</h4>
+                        <p style="color: #94a3b8; font-size: 0.9rem;">(การตัดสินใจ)</p>
+                        <div class="flip-hint"><i class="fas fa-hand-pointer"></i> แตะเพื่อดูความหมาย</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4 style="margin-bottom: 1rem; color: var(--accent-primary);">Decision (Condition)</h4>
+                        <p>จุดตัดสินใจที่มีทางเลือก</p>
+                        <ul style="text-align: left; padding-left: 1.5rem; font-size: 0.9rem; color: #cbd5e1;">
+                            <li>ต้องมีทางออกอย่างน้อย 2 ทาง (Yes/No)</li>
+                            <li>ใช้ตรวจสอบเงื่อนไข</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CSS Flowchart Visual -->
+        <div class="card flowchart-visual">
+            <div class="fc-box" style="border-radius: 25px; border-color: #cbd5e1;">Start</div>
+            <div class="arrow-down"></div>
+
+            <div class="fc-box">อ่านค่าคะแนน</div>
+            <div class="arrow-down"></div>
+
+            <div class="fc-diamond">
+                <span>คะแนน > 50?</span>
+            </div>
+
+            <div style="display: flex; gap: 4rem; position: relative;">
+                <!-- Branches would be complex in pure flexbox, keeping it simple for visual example -->
+                <div style="text-align: center;">
+                    <span style="color: var(--accent-secondary); font-size: 0.8rem;">Yes</span>
+                    <div class="arrow-down" style="height: 15px; margin: 0 auto;"></div>
+                    <div class="fc-box" style="border-color: #22c55e; background: rgba(34, 197, 94, 0.1);">สอบผ่าน
+                    </div>
+                </div>
+            </div>
+
+            <div class="arrow-down"></div>
+            <div class="fc-box" style="border-radius: 25px; border-color: #cbd5e1;">End</div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Creative Design Principles Section -->
+    <section id="creative-design" class="container hidden">
+        <h2>การออกแบบผังงานอย่างสร้างสรรค์</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
+            การเขียนผังงานไม่ใช่แค่การวาดรูป แต่คือ "ศิลปะแห่งการคิด" ที่ต้องอาศัยหลักการสำคัญ 3 ข้อ
+            เพื่อให้ได้ผลลัพธ์ที่มีประสิทธิภาพและสวยงาม
+        </p>
+
+        <div class="card-grid">
+            <!-- 1. Sequencing -->
+            <div class="card" style="border-top: 4px solid var(--accent-primary);">
+                <div style="font-size: 3rem; color: var(--accent-primary); margin-bottom: 1rem; text-align: center;">
+                    <i class="fas fa-sort-numeric-down"></i>
+                </div>
+                <h3>1. การเรียงลำดับความคิด (Sequencing)</h3>
+                <p>ลำดับที่ถูกต้องคือหัวใจสำคัญ หากสลับขั้นตอน ผลลัพธ์อาจเปลี่ยนไปโดยสิ้นเชิง (เช่น
+                    ใส่รองเท้าก่อนถุงเท้า)</p>
+                <div style="background: rgba(99, 102, 241, 0.1); padding: 1rem; border-radius: 8px; font-size: 0.9rem;">
+                    <strong>Tip:</strong> ลองเขียนรายการสิ่งที่ต้องทำออกมาทั้งหมดก่อน แล้วค่อยจัดเรียงเลข 1, 2, 3
+                </div>
+            </div>
+
+            <!-- 2. Decomposition -->
+            <div class="card" style="border-top: 4px solid var(--accent-secondary);">
+                <div style="font-size: 3rem; color: var(--accent-secondary); margin-bottom: 1rem; text-align: center;">
+                    <i class="fas fa-th-large"></i>
+                </div>
+                <h3>2. การแตกปัญหาเป็นส่วนย่อย (Decomposition)</h3>
+                <p>ปัญหาใหญ่อาจดูน่ากลัว แต่ถ้าแบ่งเป็นงานเล็กๆ จะจัดการง่ายขึ้น (เหมือนการกินเค้กทีละคำ)</p>
+                <div style="background: rgba(236, 72, 153, 0.1); padding: 1rem; border-radius: 8px; font-size: 0.9rem;">
+                    <strong>Tip:</strong> มองหา "Pattern" หรือรูปแบบที่ซ้ำกัน แล้วยุบรวมเป็นกระบวนการย่อย (Sub-process)
+                </div>
+            </div>
+
+            <!-- 3. Choice/Logic -->
+            <div class="card" style="border-top: 4px solid #22c55e;">
+                <div style="font-size: 3rem; color: #22c55e; margin-bottom: 1rem; text-align: center;">
+                    <i class="fas fa-code-branch"></i>
+                </div>
+                <h3>3. การเลือกเส้นทาง (Selection)</h3>
+                <p>ชีวิตมีทางเลือกเสมอ ผังงานที่ดีต้องครอบคลุมทุกความเป็นไปได้ (ถ้า...จะทำอะไร?)</p>
+                <div style="background: rgba(34, 197, 94, 0.1); padding: 1rem; border-radius: 8px; font-size: 0.9rem;">
+                    <strong>Tip:</strong> ถามตัวเองเสมอว่า "ถ้าคำตอบไม่ใช่ (NO) จะเกิดอะไรขึ้นต่อ?" อย่าปล่อยให้ทางตัน
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Flowchart to Code Section -->
+    <section id="flowchart-to-code" class="container hidden">
+        <h2>จากผังงาน...สู่การเขียนโปรแกรม</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
+            เมื่อเรามี "แบบแปลน" (Flowchart) ที่ดี การสร้างบ้าน (Coding) ก็เป็นเรื่องง่าย
+            มาดูความสัมพันธ์ระหว่างผังงานและโค้ดโปรแกรมกัน
+        </p>
+
+        <!-- Concept: Blueprint vs Construction -->
+        <div class="card"
+            style="display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 3rem; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(236, 72, 153, 0.1)); border: 1px solid rgba(255,255,255,0.2);">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">
+                <i class="fas fa-drafting-compass" style="color: var(--accent-primary);"></i>
+                <i class="fas fa-arrow-right" style="color: #cbd5e1; font-size: 1.5rem; margin: 0 1rem;"></i>
+                <i class="fas fa-laptop-code" style="color: var(--accent-secondary);"></i>
+            </div>
+            <h3>ผังงานคือ "แบบแปลน" &rarr; โค้ดคือ "สิ่งปลูกสร้าง"</h3>
+            <p style="max-width: 600px;">
+                เหมือนสถาปนิกที่ต้องเขียนแบบก่อนให้วิศวกรสร้างตึก โปรแกรมเมอร์ก็ต้องเขียนผังงานเพื่อวาง Logic
+                ก่อนลงมือเขียนโค้ดจริง เพื่อลดข้อผิดพลาดและทำงานได้เร็วขึ้น
+            </p>
+        </div>
+
+        <!-- Interactive Comparison: Flowchart vs Python -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start;">
+            <!-- Simple Flowchart Visual -->
+            <div class="card">
+                <h4 style="text-align: center; margin-bottom: 1.5rem; color: var(--accent-primary);">ตัวอย่างผังงาน
+                    (Flowchart)</h4>
+                <div class="flowchart-visual" style="margin-top: 0;">
+                    <div class="fc-box" style="border-radius: 25px; padding: 0.5rem 1.5rem; font-size: 0.9rem;">Start
+                    </div>
+                    <div class="arrow-down" style="height: 20px;"></div>
+
+                    <div class="fc-shape io"
+                        style="width: 120px; height: 50px; font-size: 0.8rem; margin: 0 auto; display: flex; align-items: center; justify-content: center;">
+                        <span style="transform: skew(20deg);">อายุ = 18</span>
+                    </div>
+                    <div class="arrow-down" style="height: 20px;"></div>
+
+                    <div class="fc-diamond" style="width: 80px; height: 80px; margin: 0.5rem 0;">
+                        <span style="font-size: 0.7rem;">อายุ >= 18?</span>
+                    </div>
+
+                    <div style="display: flex; gap: 2rem; justify-content: center; width: 100%;">
+                        <div style="text-align: center;">
+                            <span style="color: #22c55e; font-size: 0.7rem;">Yes</span>
+                            <div class="fc-box"
+                                style="border-color: #22c55e; background: rgba(34, 197, 94, 0.1); padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 5px;">
+                                เลือกตั้งได้</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <span style="color: #ef4444; font-size: 0.7rem;">No</span>
+                            <div class="fc-box"
+                                style="border-color: #ef4444; background: rgba(239, 68, 68, 0.1); padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 5px;">
+                                ยังไม่ได้</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Simple Code -->
+            <div class="card">
+                <h4 style="text-align: center; margin-bottom: 1.5rem; color: var(--accent-secondary);">โค้ดภาษา Python
+                </h4>
+                <div
+                    style="background: #1e293b; padding: 1.5rem; border-radius: 10px; font-family: monospace; color: #a5b4fc; line-height: 1.8;">
+                    <span style="color: #cbd5e1;"># 1. รับค่าอายุ</span><br>
+                    age = 18<br><br>
+                    <span style="color: #cbd5e1;"># 2. ตรวจสอบเงื่อนไข</span><br>
+                    <span style="color: #ec4899;">if</span> age >= 18:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;print(<span style="color: #fca5a5;">"เลือกตั้งได้"</span>)<br>
+                    <span style="color: #ec4899;">else</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;print(<span style="color: #fca5a5;">"ยังไม่ได้"</span>)
+                </div>
+                <div style="margin-top: 1.5rem; text-align: center;">
+                    <p style="font-size: 0.9rem;">เห็นไหม? โค้ดเขียนตามผังงานเป๊ะๆ!</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem;">
+            <h3>พร้อมเริ่มต้นเขียนโค้ดจริงหรือยัง?</h3>
+            <p>เมื่อเข้าใจอัลกอริทึมและผังงานแล้ว ภาษาโปรแกรมก็เป็นแค่เครื่องมือ</p>
+            <a href="#" class="hero-btn" style="margin-top: 1rem;"><i class="fas fa-code"></i> เริ่มฝึกเขียนโค้ด</a>
+        </div>
+    </section>
+
+    <!-- Common Mistakes Section -->
+    <section id="mistakes-tips" class="container hidden">
+        <h2>ข้อผิดพลาดที่พบบ่อยและการปรับปรุง</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
+            เขียนผังงานให้โปร ดูอาชีพ! มาเช็คกันหน่อยว่าหลุมพรางที่มือใหม่ชอบตกคืออะไร
+        </p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+            <!-- Mistakes -->
+            <div class="card" style="border-left: 5px solid #ef4444;">
+                <h3 style="color: #ef4444; margin-bottom: 1.5rem;"><i class="fas fa-exclamation-triangle"></i> ระวัง!
+                    หลุมพรางทั่วไป</h3>
+                <ul style="list-style: none; padding: 0; color: #cbd5e1;">
+                    <li style="margin-bottom: 1.5rem; display: flex; align-items: start; gap: 1rem;">
+                        <i class="fas fa-times-circle" style="color: #ef4444; margin-top: 5px;"></i>
+                        <div>
+                            <strong>ลืมจุดเริ่ม - จบ (Missing Start/End)</strong>
+                            <p style="font-size: 0.9rem; margin-bottom: 0; opacity: 0.8;">ผังงานที่ไม่มีจุดสิ้นสุด
+                                คือโปรแกรมที่ทำงานวนลูปไม่มีวันหยุด!</p>
+                        </div>
+                    </li>
+                    <li style="margin-bottom: 1.5rem; display: flex; align-items: start; gap: 1rem;">
+                        <i class="fas fa-times-circle" style="color: #ef4444; margin-top: 5px;"></i>
+                        <div>
+                            <strong>ซับซ้อนเกินไป (Too Complex)</strong>
+                            <p style="font-size: 0.9rem; margin-bottom: 0; opacity: 0.8;">เส้นโยงไปมาจนยุ่งเหยิงเหมือน
+                                "เส้นก๋วยเตี๋ยว" (Spaghetti Code) อ่านแล้วงงเอง</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Improvements -->
+            <div class="card" style="border-left: 5px solid #22c55e;">
+                <h3 style="color: #22c55e; margin-bottom: 1.5rem;"><i class="fas fa-magic"></i> วิธีทำให้เข้าใจง่าย</h3>
+                <ul style="list-style: none; padding: 0; color: #cbd5e1;">
+                    <li style="margin-bottom: 1.5rem; display: flex; align-items: start; gap: 1rem;">
+                        <i class="fas fa-check-circle" style="color: #22c55e; margin-top: 5px;"></i>
+                        <div>
+                            <strong>แบ่งเป็นส่วนย่อย (Sub-process)</strong>
+                            <p style="font-size: 0.9rem; margin-bottom: 0; opacity: 0.8;">ถ้าผังงานเริ่มยาวเกินไป
+                                ให้ยุบรวมขั้นตอนที่ซับซ้อนให้เป็นกล่อง "Process ย่อย" กล่องเดียว</p>
+                        </div>
+                    </li>
+                    <li style="margin-bottom: 1.5rem; display: flex; align-items: start; gap: 1rem;">
+                        <i class="fas fa-check-circle" style="color: #22c55e; margin-top: 5px;"></i>
+                        <div>
+                            <strong>ทิศทางที่ชัดเจน (Clear Flow)</strong>
+                            <p style="font-size: 0.9rem; margin-bottom: 0; opacity: 0.8;">พยายามเขียนจาก "บนลงล่าง" และ
+                                "ซ้ายไปขวา" เสมอ</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creative Activities Section -->
+    <section id="activities" class="container hidden">
+        <h2>กิจกรรมสร้างสรรค์: คิด–เขียน–ออกแบบ</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
+            ฝึกฝนทักษะอัลกอริทึมผ่านกิจกรรมสนุกๆ ที่จะเปลี่ยนคุณให้เป็นนักออกแบบระบบตัวจริง
+        </p>
+
+        <div class="card-grid">
+            <!-- 1. Story to Flowchart -->
+            <div class="card" style="border: 2px dashed var(--accent-primary); display: flex; flex-direction: column;">
+                <div style="font-size: 2.5rem; color: var(--accent-primary); margin-bottom: 1rem; text-align: center;">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <h3 style="text-align: center;">1. ออกแบบผังงานจากเรื่องราว</h3>
+                <p>ฝึกจับประเด็นสำคัญจากนิทานหรือเหตุการณ์ แล้วแปลงเป็นลำดับขั้นตอน</p>
+                <div style="background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 8px; flex-grow: 1;">
+                    <strong>🎯 Challenge:</strong><br>
+                    ลองเขียนผังงานเรื่อง <em>"กระต่ายกับเต่า"</em>
+                </div>
+                <a href="activity-story.html" class="hero-btn"
+                    style="margin-top: 1.5rem; text-align: center; font-size: 1rem; padding: 0.8rem;">
+                    ดูรายละเอียด <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- 2. Simple Game -->
+            <div class="card"
+                style="border: 2px dashed var(--accent-secondary); display: flex; flex-direction: column;">
+                <div
+                    style="font-size: 2.5rem; color: var(--accent-secondary); margin-bottom: 1rem; text-align: center;">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <h3 style="text-align: center;">2. สร้างเกมง่าย ๆ ด้วยผังงาน</h3>
+                <p>ออกแบบ Logic ของเกมที่เราเล่นกันทุกวัน</p>
+                <div style="background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 8px; flex-grow: 1;">
+                    <strong>🎯 Challenge:</strong><br>
+                    เขียนผังงาน <em>"เป่ายิ้งฉุบ"</em>
+                </div>
+                <a href="activity-game.html" class="hero-btn"
+                    style="margin-top: 1.5rem; text-align: center; font-size: 1rem; padding: 0.8rem;">
+                    ดูรายละเอียด <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- 3. Daily Problem Solving -->
+            <div class="card" style="border: 2px dashed #22c55e; display: flex; flex-direction: column;">
+                <div style="font-size: 2.5rem; color: #22c55e; margin-bottom: 1rem; text-align: center;">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3 style="text-align: center;">3. ผังงานแก้ปัญหาชีวิตประจำวัน</h3>
+                <p>ใช้กระบวนการคิดแบบเป็นระบบจัดการกับความวุ่นวาย</p>
+                <div style="background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 8px; flex-grow: 1;">
+                    <strong>🎯 Challenge:</strong><br>
+                    วางแผน <em>"ทำอย่างไรเมื่อตื่นสาย?"</em>
+                </div>
+                <a href="activity-daily.html" class="hero-btn"
+                    style="margin-top: 1.5rem; text-align: center; font-size: 1rem; padding: 0.8rem;">
+                    ดูรายละเอียด <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Creative Algorithms Project. Created for Education.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ผังงานแก้ปัญหาชีวิต - Daily Algorithm</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body style="background-image: radial-gradient(at 20% 80%, hsla(142, 71%, 45%, 0.2) 0, transparent 100%);">
+
+    <nav
+        style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 1rem 2rem; background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.1);">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; padding: 0;">
+            <a href="index.html#activities" class="logo"
+                style="text-decoration: none; font-size: 1.5rem; font-weight: 800; color: #fff;">
+                <i class="fas fa-arrow-left"></i> ย้อนกลับ
+            </a>
+        </div>
+    </nav>
+
+    <div class="container" style="margin-top: 8rem; max-width: 800px;">
+        <div class="card" style="border: 2px dashed #22c55e;">
+            <div style="font-size: 4rem; color: #22c55e; margin-bottom: 1rem; text-align: center;">
+                <i class="fas fa-tools"></i>
+            </div>
+            <h1 style="text-align: center; margin-bottom: 2rem;">กิจกรรม: แก้ปัญหาตื่นสาย</h1>
+
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">
+                ปัญหานี้ต้องใช้ "การตัดสินใจ" (Decision) เพื่อเลือกเส้นทางที่ดีที่สุดให้ไปทันเวลา
+            </p>
+
+            <div style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 15px; margin-bottom: 2rem;">
+                <h3><i class="fas fa-clock"></i> สถานการณ์: ตื่นสาย 7:30 น. (เข้าเรียน 8:00)</h3>
+                <p>เป้าหมาย: ไปโรงเรียนให้ทัน</p>
+                <hr style="border-color: rgba(255,255,255,0.1); margin: 1rem 0;">
+                <p><strong>ตัวแปรสำคัญ:</strong></p>
+                <ul>
+                    <li>เวลารถติด? (Traffic)</li>
+                    <li>วิธีการเดินทาง (รถเมล์ / มอเตอร์ไซค์ / พ่อไปส่ง)</li>
+                    <li>กิจกรรมที่ตัดออกได้ (อาหารเช้า / อาบน้ำ?)</li>
+                </ul>
+            </div>
+
+            <h3 style="color: #22c55e; margin-bottom: 1rem;">Flowchart Design Challenge</h3>
+            <div class="flowchart-visual" style="align-items: center; display: flex; flex-direction: column;">
+                <div class="fc-box start-end" style="border-radius: 25px; background: #22c55e;">Start</div>
+                <div class="arrow-down"></div>
+                <div class="fc-diamond" style="width: 130px; height: 130px;">
+                    <span style="font-size: 0.8rem;">เหลือเวลา > 30 นาที?</span>
+                </div>
+
+                <div
+                    style="display: flex; justify-content: space-between; width: 100%; max-width: 400px; margin-top: 1rem;">
+                    <div style="text-align: center; width: 45%;">
+                        <div style="color: #22c55e; margin-bottom: 5px;">Yes</div>
+                        <div class="fc-box" style="width: 100%;">นั่งรถเมล์</div>
+                    </div>
+                    <div style="text-align: center; width: 45%;">
+                        <div style="color: #ef4444; margin-bottom: 5px;">No</div>
+                        <div class="fc-box" style="width: 100%;">เรียกวินมอไซค์</div>
+                    </div>
+                </div>
+
+                <div class="arrow-down" style="margin-top: 1rem;"></div>
+                <div class="fc-box start-end" style="border-radius: 25px; background: #22c55e;">ถึงโรงเรียน</div>
+            </div>
+
+            <div
+                style="margin-top: 3rem; background: rgba(255,255,255,0.02); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #3b82f6;">
+                <h4 style="color: #3b82f6; margin-bottom: 0.5rem;"><i class="fas fa-external-link-alt"></i>
+                    แหล่งข้อมูลเพิ่มเติม</h4>
+                <p style="margin-bottom: 0.5rem; color: #cbd5e1;">ศึกษาเพิ่มเติมเกี่ยวกับผังงานช่วยคิดและแก้ปัญหา
+                    (Problem Solving Flowchart)</p>
+                <a href="https://brightsidepeople.com/problem-solving-flowchart-%E0%B9%81%E0%B8%9C%E0%B8%87%E0%B8%9C%E0%B8%B1%E0%B8%87%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89/"
+                    target="_blank" style="color: #60a5fa; text-decoration: underline;">
+                    อ่านบทความ: ผังงานช่วยคิดและแก้ปัญหา &rarr;
+                </a>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="index.html#activities" class="hero-btn">กลับไปหน้ากิจกรรมรวม</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
